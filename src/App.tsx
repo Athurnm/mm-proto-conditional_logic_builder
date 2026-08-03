@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import {
   GripVertical,
   ArrowUp,
@@ -10,7 +10,6 @@ import {
   X,
   AlertCircle,
   Code2,
-  Sparkles,
   HelpCircle,
   Edit3,
   Layers,
